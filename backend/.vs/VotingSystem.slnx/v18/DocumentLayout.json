@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\services\\redisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\services\\redisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\controllers\\pollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\controllers\\pollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\services\\iredisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\services\\iredisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\data\\migrations\\20260322150754_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\data\\migrations\\20260322150754_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\docker||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\docker||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|c:\\users\\arkad\\projectdocker\\votingsystem\\backend\\votingsystem.api\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C909FCDC-0C42-8263-9130-040699B89702}|VotingSystem.API\\VotingSystem.API.csproj|solutionrelative:votingsystem.api\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Dockerfile",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Dockerfile",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Dockerfile",
+              "RelativeToolTip": "VotingSystem.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-22T16:29:38.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RedisService.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Services\\RedisService.cs",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Services\\RedisService.cs",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Services\\RedisService.cs",
+              "RelativeToolTip": "VotingSystem.API\\Services\\RedisService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAawCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T15:41:48.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRedisService.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Services\\IRedisService.cs",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Services\\IRedisService.cs",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Services\\IRedisService.cs",
+              "RelativeToolTip": "VotingSystem.API\\Services\\IRedisService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T15:41:17.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260322150754_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Data\\Migrations\\20260322150754_InitialCreate.cs",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Data\\Migrations\\20260322150754_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Data\\Migrations\\20260322150754_InitialCreate.cs",
+              "RelativeToolTip": "VotingSystem.API\\Data\\Migrations\\20260322150754_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T15:07:54.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Program.cs",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Program.cs",
+              "RelativeToolTip": "VotingSystem.API\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:43:23.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PollController.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Controllers\\PollController.cs",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Controllers\\PollController.cs",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Controllers\\PollController.cs",
+              "RelativeToolTip": "VotingSystem.API\\Controllers\\PollController.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAAAJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:44:41.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Docker",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Docker",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Docker",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Docker",
+              "RelativeToolTip": "VotingSystem.API\\Docker",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-22T15:07:20.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "VotingSystem.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\appsettings.json",
+              "RelativeToolTip": "VotingSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-14T12:45:31.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "VotingSystem.API\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:43:05.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Models\\Models.cs",
+              "RelativeDocumentMoniker": "VotingSystem.API\\Models\\Models.cs",
+              "ToolTip": "C:\\Users\\arkad\\ProjectDocker\\VotingSystem\\backend\\VotingSystem.API\\Models\\Models.cs",
+              "RelativeToolTip": "VotingSystem.API\\Models\\Models.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:42:29.826Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
